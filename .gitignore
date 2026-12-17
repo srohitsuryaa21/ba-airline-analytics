@@ -1,0 +1,14 @@
+data/
+out/
+*.csv
+*.xlsx
+*.pptx
+*.ipynb
+*.cbm
+*.pkl
+.env*
+.venv/
+__pycache__/
+catboost_info/
+.ipynb_checkpoints/
+*.log

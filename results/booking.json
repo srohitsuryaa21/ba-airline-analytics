@@ -1,0 +1,58 @@
+{
+  "records": 49281,
+  "duplicates_removed": 719,
+  "positives": 7391,
+  "prevalence": 0.1499766644345691,
+  "top_count": 4930,
+  "top_booked": 2207,
+  "precision_at_10": 0.44766734279918863,
+  "lift": 2.9849133162612387,
+  "recall_at_10": 0.2986064132052496,
+  "mean": {
+    "roc_auc": 0.7981475956103402,
+    "average_precision": 0.386389507516139,
+    "brier": 0.1077458670821583
+  },
+  "folds": [
+    {
+      "roc_auc": 0.7910976132256669,
+      "average_precision": 0.3753436477098698,
+      "brier": 0.10890823461432203
+    },
+    {
+      "roc_auc": 0.7975609354549271,
+      "average_precision": 0.3888891283112064,
+      "brier": 0.1079593033288074
+    },
+    {
+      "roc_auc": 0.7937268585472316,
+      "average_precision": 0.3802151809177298,
+      "brier": 0.10834173571544416
+    },
+    {
+      "roc_auc": 0.8022857789459282,
+      "average_precision": 0.38532816117073837,
+      "brier": 0.10708030510151018
+    },
+    {
+      "roc_auc": 0.8060667918779478,
+      "average_precision": 0.40217141947115054,
+      "brier": 0.10643975665070773
+    }
+  ],
+  "importance": {
+    "booking_origin": 0.11536304854444786,
+    "route": 0.09579200410650203,
+    "length_of_stay": 0.011330385735810694,
+    "sales_channel": 0.009027503478900262,
+    "wants_extra_baggage": 0.007001748412999459,
+    "purchase_lead": 0.0035552264222854456,
+    "wants_preferred_seat": 0.0035322925165524764,
+    "wants_in_flight_meals": 0.0022238181562558136,
+    "flight_duration": 0.00170327926319907,
+    "num_passengers": 0.0010513750261283762,
+    "trip_type": 0.0006243860899753318,
+    "flight_hour": 0.0003550535502952534,
+    "flight_day": 0.00010845485799970689
+  }
+}
